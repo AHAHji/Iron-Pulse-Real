@@ -1,0 +1,6 @@
+{
+  "name": "Iron Pulse Fitness",
+  "description": "Ultra-premium, luxury, futuristic fitness experience representing the pinnacle of elite training and interactive technology.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
